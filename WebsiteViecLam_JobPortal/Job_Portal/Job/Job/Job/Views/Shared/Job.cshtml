@@ -1,0 +1,444 @@
+﻿@using Job.Models
+@{
+    var locations = ViewBag.Locations ?? new List<string>();
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <title>Vieclam.com- Tìm việc làm, Tuyển dụng</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        /* Header */
+        .header {
+            background: white;
+            padding: 15px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+            .logo .top {
+                color: #333;
+            }
+
+            .logo .cv {
+                color: #2B4C7E;
+            }
+
+        .nav {
+            display: flex;
+            gap: 30px;
+        }
+
+            .nav a {
+                text-decoration: none;
+                color: #333;
+                font-weight: 500;
+            }
+
+        .header-actions {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 10px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 500;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-register {
+            background: white;
+            color: #2B4C7E;
+            border: 1px solid #2B4C7E;
+        }
+
+        .btn-login {
+            background: linear-gradient(to bottom, #2B4C7E, #3EB5C4);
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(to bottom, #2B4C7E, #3EB5C4);
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+
+        .search-box {
+            background: white;
+            border-radius: 50px;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            max-width: 900px;
+            margin: 0 auto;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .search-input {
+            flex: 1;
+            border: none;
+            padding: 15px 25px;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .location-input {
+            border: none;
+            border-left: 1px solid #ddd;
+            padding: 15px 25px;
+            font-size: 16px;
+            outline: none;
+            width: 200px;
+        }
+
+        .search-btn {
+            background: linear-gradient(to bottom, #2B4C7E, #3EB5C4);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            border: none;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        /* Main Content */
+        .main-content {
+            max-width: 100%;
+            width: 100%;
+            margin: 40px auto;
+            padding: 0 30px;
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 30px;
+        }
+
+
+        /* Categories */
+        .categories {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            height: fit-content;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .category-item {
+            padding: 15px;
+            border-bottom: 1px solid #f0f0f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+            .category-item:hover {
+                background: linear-gradient(to bottom, #2B4C7E, #3EB5C4);
+            }
+
+            .category-item:last-child {
+                border-bottom: none;
+            }
+
+        /* Right Content */
+        .right-content {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        /* Stats */
+        .stats {
+            background: linear-gradient(to bottom, #2B4C7E, #3EB5C4);
+            border-radius: 15px;
+            padding: 30px;
+            color: white;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        /* Jobs Section */
+        .jobs-section {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+            .section-header h2 {
+                font-size: 24px;
+                color: #00b14f;
+            }
+
+        .view-all {
+            color: #00b14f;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .filter-tabs {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+        }
+
+        .filter-tab {
+            padding: 10px 20px;
+            border-radius: 25px;
+            border: 1px solid #ddd;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+            .filter-tab.active {
+                background: linear-gradient(to bottom, #2B4C7E, #3EB5C4);
+                color: white;
+                border-color: #00b14f;
+            }
+
+        .job-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); /* 4 cột y chang TopCV */
+            gap: 20px;
+            width: 100%;
+        }
+
+
+        .job-card {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+            .job-card:hover {
+                box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+                transform: translateY(-2px);
+            }
+
+        .company-logo {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(to bottom, #2B4C7E, #3EB5C4);
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .job-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .company-name {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .job-info {
+            font-size: 13px;
+            color: #888;
+        }
+
+        .jobs-section {
+            width: 100%;
+            max-width: 100% !important;
+            padding: 30px;
+            border-radius: 15px;
+            background: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <a  style="text-decoration:none " href="@Url.Action("Index", "Home")">
+                <div class="logo">
+                    <span class="top">Vietlam</span><span class="cv">.com</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <a href="#">Việc làm</a>
+                <a href="#">Tạo CV</a>
+                <a href="#">Công cụ</a>
+                <a href="#">Cẩm nang nghề nghiệp</a>
+                @if (Session["Role"] != null && Session["Role"].ToString() == "Candidate")
+                {
+                    <a href="/Home/Profile">Hồ sơ cá nhân</a>
+
+                }
+
+            </nav>
+            <div class="header-actions">
+
+                @if (Session["UserName"] != null)
+                {
+                    <a href="@Url.Action("Logout", "Account")" class="btn btn-danger btn-sm">
+                        Xin chào @Session["UserName"]! Đăng xuất
+                    </a>
+                }
+                else
+                {
+                    <a href="@Url.Action("Dangky", "Account")" class="btn btn-register">Đăng ký</a>
+                    <a href="@Url.Action("Login", "Account")" class="btn btn-login">Đăng nhập</a>
+                }
+                @if (Session["Role"] != null && Session["Role"].ToString() == "Admin")
+                {
+                    <a href="/Admin/Dashboard"
+                       class="btn btn-login"
+                       style="background:#8E44AD;color:white;margin-left:20px;border-radius:5px;">
+                        🔧 Admin Panel
+                    </a>
+                }
+
+                @if (Session["Role"] != null && Session["Role"].ToString() == "Employer")
+                {
+                    <div style="margin-left:20px; display:flex; gap:10px;">
+
+                        <a href="/Employer/Dashboard"
+                           class="btn btn-login"
+                           style="background:#2B4C7E;color:white;border-radius:5px;">
+                            Quản lý tuyển dụng
+                        </a>
+
+                        <a href="/Employer/CreateJob"
+                           class="btn btn-register"
+                           style="border-color:#00b14f;color:#00b14f;">
+                            Đăng tin mới
+                        </a>
+
+                        <a href="/Employer/MyJobs"
+                           class="btn btn-register"
+                           style="border-color:#2B4C7E;color:#2B4C7E;">
+                            Tin đã đăng
+                        </a>
+                        <a href="/Employer/CompanyProfile"
+                           class="btn btn-register"
+                           style="border-color:#ff9800;color:#ff9800;">
+                            Hồ sơ công ty
+                        </a>
+
+                    </div>
+                }
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <form action="/Home/Search" method="get" class="search-box">
+
+                <!-- input từ khóa -->
+                <input type="text" name="keyword" class="search-input"
+                       placeholder="Vị trí tuyển dụng, tên công ty" />
+
+                <!-- dropdown địa điểm -->
+                <select name="location" class="location-input">
+                    <option value="">Địa điểm</option>
+
+                    @foreach (var loc in locations)
+                    {
+                        <option value="@loc">@loc</option>
+                    }
+
+                </select>
+
+                <!-- nút tìm kiếm -->
+                <button type="submit" class="search-btn">
+                    🔍 Tìm kiếm
+                </button>
+            </form>
+
+        </div>
+    </section>
+
+
+        <!-- Right Content -->
+        <main class="right-content">
+
+
+            <!-- Jobs Section -->
+            <section class="jobs-section">
+
+                <div>
+                    @RenderBody()
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

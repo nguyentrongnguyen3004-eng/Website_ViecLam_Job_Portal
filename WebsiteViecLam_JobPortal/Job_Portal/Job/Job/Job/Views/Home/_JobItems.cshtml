@@ -1,0 +1,20 @@
+﻿@model IEnumerable<Job.Models.JobListView>
+
+@foreach (var job in Model)
+{
+    <div class="job-card">
+        <img src="@Url.Content("~/Uploads/Logos/" + job.LogoUrl)" class="company-logo" />
+
+        <div class="job-title">@job.Title</div>
+
+        <div class="company-name">@job.CompanyName</div>
+
+        <div class="job-info" style="color:green; font-weight:bold;">
+            @job.Salary
+        </div>
+
+        <div class="job-info">@job.Location</div>
+
+    </div>
+}
+

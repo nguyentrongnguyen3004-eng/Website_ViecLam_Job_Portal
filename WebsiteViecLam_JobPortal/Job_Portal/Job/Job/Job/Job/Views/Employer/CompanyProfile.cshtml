@@ -1,0 +1,147 @@
+﻿@model Job.Models.EmployerCompanyProfileView
+
+@{
+    ViewBag.Title = "Hồ sơ công ty";
+    Layout = "~/Views/Shared/Job.cshtml";
+}
+
+<style>
+    .company-wrapper {
+        background: #fff;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        max-width: 900px;
+    }
+
+    .company-title {
+        font-size: 24px;
+        font-weight: bold;
+        color: #2b4c7e;
+        margin-bottom: 15px;
+    }
+
+    .company-status {
+        margin-bottom: 15px;
+        font-size: 14px;
+    }
+
+        .company-status span {
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+    .verified {
+        background: #d4edda;
+        color: #155724;
+    }
+
+    .unverified {
+        background: #fff3cd;
+        color: #856404;
+    }
+
+    .form-control {
+        border-radius: 8px;
+        padding: 10px;
+    }
+
+    .btn-save {
+        background: linear-gradient(to right,#2b4c7e,#3eb5c4);
+        color: #fff;
+        border-radius: 8px;
+        padding: 9px 22px;
+        border: none;
+    }
+</style>
+
+<div class="company-wrapper">
+    <div class="company-title">🏢 Hồ sơ công ty</div>
+
+    <div class="company-status">
+        Trạng thái:
+        @if (Model.IsVerified)
+        {
+            <span class="verified">Đã được Admin xác minh ✔</span>
+        }
+        else
+        {
+            <span class="unverified">Chưa được xác minh</span>
+        }
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    @using (Html.BeginForm("CompanyProfile", "Employer",
+        FormMethod.Post, new { enctype = "multipart/form-data" }))
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="row">
+            <div class="col-md-8">
+
+                <div class="form-group mb-3">
+                    <label>Tên công ty *</label>
+                    @Html.TextBoxFor(m => m.CompanyName,
+                        new { @class = "form-control", placeholder = "VD: FPT Software" })
+                    @Html.ValidationMessageFor(m => m.CompanyName, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="form-group mb-3">
+                    <label>Mã số thuế</label>
+                    @Html.TextBoxFor(m => m.TaxCode, new { @class = "form-control" })
+                </div>
+
+                <div class="form-group mb-3">
+                    <label>Website</label>
+                    @Html.TextBoxFor(m => m.Website,
+                        new { @class = "form-control", placeholder = "https://..." })
+                </div>
+
+                <div class="form-group mb-3">
+                    <label>Số điện thoại</label>
+                    @Html.TextBoxFor(m => m.Phone, new { @class = "form-control" })
+                </div>
+
+                <div class="form-group mb-3">
+                    <label>Địa chỉ</label>
+                    @Html.TextAreaFor(m => m.Address,
+                        new { @class = "form-control", rows = "3" })
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+                <div class="form-group mb-3">
+                    <label>Logo hiện tại</label>
+                    <div style="margin-top:8px;">
+                        @if (!string.IsNullOrEmpty(Model.LogoUrl))
+                        {
+                            <img src="@Url.Content(Model.LogoUrl)"
+                                 style="width:140px;height:140px;object-fit:contain;border-radius:12px;border:1px solid #eee;" />
+                        }
+                        else
+                        {
+                            <div style="width:140px;height:140px;border-radius:12px;border:1px dashed #ccc;
+                                        display:flex;align-items:center;justify-content:center;font-size:13px;color:#777;">
+                                Chưa có logo
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label>Upload logo mới</label>
+                    <input type="file" name="logoFile" class="form-control" />
+                </div>
+            </div>
+        </div>
+
+        <button type="submit" class="btn-save">💾 Lưu thay đổi</button>
+    }
+</div>

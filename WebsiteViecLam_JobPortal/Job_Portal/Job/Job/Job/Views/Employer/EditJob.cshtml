@@ -1,0 +1,128 @@
+﻿@model Job.Models.JobCreateEditView
+
+@{
+    ViewBag.Title = "Chỉnh sửa tin tuyển dụng";
+    Layout = "~/Views/Shared/Job.cshtml";
+}
+
+<style>
+    .edit-wrapper {
+        background: #fff;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        margin-bottom: 40px;
+    }
+
+    .title-header {
+        font-size: 26px;
+        font-weight: bold;
+        color: #2b4c7e;
+        margin-bottom: 20px;
+    }
+
+    .form-control {
+        border-radius: 8px;
+        padding: 12px;
+    }
+
+    .btn-save {
+        background: linear-gradient(to right, #2B4C7E, #3EB5C4);
+        color: white;
+        padding: 10px 25px;
+        border-radius: 8px;
+        font-size: 16px;
+    }
+
+    .btn-back {
+        margin-left: 10px;
+        padding: 10px 25px;
+        background: #ddd;
+        border-radius: 8px;
+    }
+</style>
+
+<div class="edit-wrapper">
+
+    <h2 class="title-header">✏ Chỉnh sửa tin tuyển dụng</h2>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    @using (Html.BeginForm("EditJob", "Employer", FormMethod.Post))
+    {
+        @Html.AntiForgeryToken()
+        @Html.HiddenFor(m => m.JobId)
+
+        <!-- TIÊU ĐỀ -->
+        <div class="form-group mb-3">
+            <label>Tiêu đề công việc *</label>
+            @Html.TextBoxFor(m => m.Title, new { @class = "form-control", placeholder = "VD: Senior Developer" })
+            @Html.ValidationMessageFor(m => m.Title, "", new { @class = "text-danger" })
+        </div>
+
+        <!-- MÔ TẢ -->
+        <div class="form-group mb-3">
+            <label>Mô tả *</label>
+            @Html.TextAreaFor(m => m.Description,
+                new { @class = "form-control", rows = "6", placeholder = "Nội dung mô tả công việc..." })
+            @Html.ValidationMessageFor(m => m.Description, "", new { @class = "text-danger" })
+        </div>
+
+        <!-- YÊU CẦU -->
+        <div class="form-group mb-3">
+            <label>Yêu cầu ứng viên</label>
+            @Html.TextAreaFor(m => m.Requirements,
+                new { @class = "form-control", rows = "6", placeholder = "Các yêu cầu của vị trí..." })
+        </div>
+
+        <div class="row">
+            <div class="col-md-6">
+
+                <div class="form-group mb-3">
+                    <label>Mức lương</label>
+                    @Html.DropDownListFor(m => m.SalaryId, (SelectList)ViewBag.SalaryList,
+                        "-- Chọn mức lương --", new { @class = "form-control" })
+                </div>
+
+                <div class="form-group mb-3">
+                    <label>Ngành nghề</label>
+                    @Html.DropDownListFor(m => m.IndustryId, (SelectList)ViewBag.IndustryList,
+                        "-- Chọn ngành nghề --", new { @class = "form-control" })
+                </div>
+
+            </div>
+            <div class="col-md-6">
+
+                <div class="form-group mb-3">
+                    <label>Địa điểm</label>
+                    @Html.DropDownListFor(m => m.LocationId, (SelectList)ViewBag.LocationList,
+                        "-- Chọn địa điểm --", new { @class = "form-control" })
+                </div>
+
+                <div class="form-group mb-3">
+                    <label>Kinh nghiệm</label>
+                    @Html.DropDownListFor(m => m.ExperienceId, (SelectList)ViewBag.ExperienceList,
+                        "-- Chọn kinh nghiệm --", new { @class = "form-control" })
+                </div>
+
+            </div>
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Hình thức làm việc</label>
+            @Html.TextBoxFor(m => m.EmploymentType, new { @class = "form-control", placeholder = "VD: Full-time" })
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Ngày hết hạn</label>
+            @Html.TextBoxFor(m => m.ExpiresAt, "{0:yyyy-MM-dd}", new { @class = "form-control", type = "date" })
+        </div>
+
+        <button class="btn-save">💾 Lưu thay đổi</button>
+
+        <a href="/Employer/MyJobs" class="btn-back">⬅ Quay lại</a>
+    }
+</div>

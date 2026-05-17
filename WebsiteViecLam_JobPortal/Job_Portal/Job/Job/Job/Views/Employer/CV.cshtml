@@ -1,0 +1,113 @@
+﻿
+
+@model Job.Models.CandidateApplicationDetailView
+
+@{
+    ViewBag.Title = "Chi tiết hồ sơ ứng viên";
+    Layout = "~/Views/Shared/Job.cshtml";
+}
+
+<style>
+    .cv-container {
+        max-width: 900px;
+        margin: 30px auto;
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .avatar {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #eee;
+    }
+
+    .section-title {
+        font-size: 20px;
+        font-weight: bold;
+        margin-top: 25px;
+        border-left: 5px solid #007bff;
+        padding-left: 10px;
+    }
+
+    .info-row {
+        margin-bottom: 8px;
+        font-size: 15px;
+    }
+
+    .cv-download-btn {
+        margin-top: 15px;
+    }
+</style>
+
+<div class="cv-container">
+
+    <div class="d-flex align-items-center">
+        <img src="@Model.AvatarUrl" class="avatar" />
+
+        <div class="ms-3">
+            <h2>@Model.FullName</h2>
+            <div>@Model.Headline</div>
+            <div class="text-muted">📞 @Model.Phone</div>
+        </div>
+    </div>
+
+    <hr />
+
+    <div class="section-title">Tóm tắt</div>
+    <p>@Model.Summary</p>
+
+    <div class="section-title">CV đính kèm</div>
+    @if (!string.IsNullOrEmpty(Model.CVUrl))
+    {
+        <a href="@Model.CVUrl" target="_blank" class="btn btn-primary cv-download-btn">
+            📄 Xem CV (PDF)
+        </a>
+    }
+    else
+    {
+        <p class="text-danger">Ứng viên chưa tải CV.</p>
+    }
+
+    <div class="section-title">Thông tin ứng tuyển</div>
+
+    <div class="info-row">
+        <strong>Ngày ứng tuyển:</strong> @Model.AppliedAt.ToString("dd/MM/yyyy HH:mm")
+    </div>
+
+    <div class="info-row">
+        <strong>Trạng thái:</strong>
+        @{
+            string status = Model.Status switch
+            {
+                0 => "⏳ Chờ xem",
+                1 => "👁 Đã xem",
+                2 => "📅 Hẹn phỏng vấn",
+                3 => "🗣 Đã phỏng vấn",
+                4 => "✅ Đậu",
+                5 => "❌ Rớt",
+                6 => "⚠ Đã rút hồ sơ",
+                _ => "Không xác định"
+            };
+        }
+        @status
+    </div>
+
+    @if (!string.IsNullOrEmpty(Model.RecruiterNote))
+    {
+        <div class="info-row">
+            <strong>Ghi chú của nhà tuyển dụng:</strong> @Model.RecruiterNote
+        </div>
+    }
+
+    <hr />
+
+    <a href="/Employer/Applications?job=@ViewBag.JobId" class="btn btn-secondary">
+        ⬅ Quay lại danh sách ứng viên
+    </a>
+
+</div>
+

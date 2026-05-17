@@ -1,0 +1,262 @@
+﻿@model IEnumerable<Job.Models.usp_Employer_GetApplicationsByJobResult>
+
+@{
+    ViewBag.Title = "Ứng viên ứng tuyển";
+    Layout = "~/Views/Shared/Job.cshtml";
+
+    Guid jobId = (Guid)ViewBag.JobId;
+    byte? currentStatus = ViewBag.Status as byte?;
+}
+
+<style>
+    .apps-wrapper {
+        background: #fff;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        margin-bottom: 40px;
+    }
+
+    .apps-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .apps-title {
+        font-size: 24px;
+        font-weight: 700;
+        color: #2b4c7e;
+    }
+
+    .status-filter select {
+        padding: 6px 10px;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+    }
+
+    .app-card {
+        border-radius: 12px;
+        padding: 18px 20px;
+        background: #fafbff;
+        border: 1px solid #e5e7ff;
+        margin-bottom: 15px;
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+    }
+
+    .app-main {
+        flex: 1;
+    }
+
+    .app-name {
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 5px;
+    }
+
+    .app-meta {
+        font-size: 14px;
+        color: #555;
+        margin-bottom: 3px;
+    }
+
+    .badge-status {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+        margin-top: 5px;
+    }
+
+    .st-0 {
+        background: #fff3cd;
+        color: #856404;
+    }
+    /* chờ xem */
+    .st-1 {
+        background: #e2e3ff;
+        color: #343a40;
+    }
+    /* đã xem */
+    .st-2 {
+        background: #cce5ff;
+        color: #004085;
+    }
+    /* hẹn pv */
+    .st-3 {
+        background: #d1ecf1;
+        color: #0c5460;
+    }
+    /* đã pv */
+    .st-4 {
+        background: #d4edda;
+        color: #155724;
+    }
+    /* đậu */
+    .st-5 {
+        background: #f8d7da;
+        color: #721c24;
+    }
+    /* rớt */
+    .st-6 {
+        background: #eeeeee;
+        color: #555;
+    }
+    /* rút */
+
+    .app-actions {
+        width: 260px;
+        border-left: 1px dashed #ddd;
+        padding-left: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+        .app-actions form {
+            margin-top: 8px;
+        }
+
+        .app-actions select,
+        .app-actions textarea {
+            width: 100%;
+            font-size: 13px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            padding: 6px 8px;
+        }
+
+    .btn-small {
+        margin-top: 6px;
+        width: 100%;
+        padding: 7px 10px;
+        border-radius: 8px;
+        border: none;
+        cursor: pointer;
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    .btn-status {
+        background: linear-gradient(to right, #2b4c7e, #3eb5c4);
+        color: #fff;
+    }
+
+    .btn-back {
+        display: inline-block;
+        margin-top: 15px;
+        font-size: 14px;
+    }
+
+    .empty-note {
+        padding: 15px;
+        border-radius: 10px;
+        background: #fff7e6;
+        border: 1px solid #ffe0a3;
+        color: #7c5b00;
+    }
+</style>
+
+<div class="apps-wrapper">
+
+    <div class="apps-header">
+        <div>
+            <div class="apps-title">👥 Ứng viên ứng tuyển</div>
+            <a href="/Employer/MyJobs" class="btn-back">⬅ Quay lại danh sách tin</a>
+        </div>
+
+        <div class="status-filter">
+            <form method="get" action="/Employer/Applications/@jobId">
+                <select name="status" onchange="this.form.submit()">
+                    <option value="">Tất cả trạng thái</option>
+                    <option value="0" @(currentStatus == 0 ? "selected" : "")>Chờ xem</option>
+                    <option value="1" @(currentStatus == 1 ? "selected" : "")>Đã xem</option>
+                    <option value="2" @(currentStatus == 2 ? "selected" : "")>Hẹn phỏng vấn</option>
+                    <option value="3" @(currentStatus == 3 ? "selected" : "")>Đã phỏng vấn</option>
+                    <option value="4" @(currentStatus == 4 ? "selected" : "")>Trúng tuyển</option>
+                    <option value="5" @(currentStatus == 5 ? "selected" : "")>Từ chối</option>
+                    <option value="6" @(currentStatus == 6 ? "selected" : "")>Ứng viên rút</option>
+                </select>
+            </form>
+        </div>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="empty-note">
+            Chưa có ứng viên nào ứng tuyển cho tin này.
+        </div>
+    }
+    else
+    {
+        foreach (var item in Model)
+        {
+            byte st = (byte)item.status;
+            string statusText = "";
+            string statusClass = "st-0";
+
+            if (st == 0) { statusText = "Chờ xem"; statusClass = "st-0"; }
+            else if (st == 1) { statusText = "Đã xem"; statusClass = "st-1"; }
+            else if (st == 2) { statusText = "Hẹn phỏng vấn"; statusClass = "st-2"; }
+            else if (st == 3) { statusText = "Đã phỏng vấn"; statusClass = "st-3"; }
+            else if (st == 4) { statusText = "Đã trúng tuyển"; statusClass = "st-4"; }
+            else if (st == 5) { statusText = "Từ chối"; statusClass = "st-5"; }
+            else if (st == 6) { statusText = "Ứng viên đã rút"; statusClass = "st-6"; }
+
+            <div class="app-card">
+                <div class="app-main">
+                    <div class="app-name">@item.full_name</div>
+                    <div class="app-meta">📧 @item.email</div>
+                    <div class="app-meta">📞 @item.phone</div>
+                    <div class="app-meta">💼 @item.headline</div>
+                    <div class="app-meta">⏱ Nộp lúc: @item.applied_at</div>
+                    <span class="badge-status @statusClass">@statusText</span>
+                    @if (!string.IsNullOrEmpty(item.cv_url))
+                    {
+                        <div style="margin-top:8px;">
+                            <a href="@item.cv_url" target="_blank">📄 Xem CV</a>
+                        </div>
+                    }
+                    @if (!string.IsNullOrEmpty(item.cover_letter))
+                    {
+                        <div style="margin-top:8px;font-size:13px;color:#555;">
+                            <b>Thư ứng tuyển:</b> @item.cover_letter
+                        </div>
+                    }
+                </div>
+
+                <div class="app-actions">
+                    <div>
+                        <b>Cập nhật trạng thái</b>
+                        <form method="post" action="/Employer/UpdateApplicationStatus">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="applicationId" value="@item.application_id" />
+                            <input type="hidden" name="jobId" value="@jobId" />
+
+                            <select name="newStatus">
+                                <option value="1">Đã xem</option>
+                                <option value="2">Hẹn phỏng vấn</option>
+                                <option value="3">Đã phỏng vấn</option>
+                                <option value="4">Trúng tuyển</option>
+                                <option value="5">Từ chối</option>
+                            </select>
+
+                            <textarea name="note"
+                                      rows="3"
+                                      placeholder="Ghi chú cho ứng viên (không bắt buộc)"
+                                      style="margin-top:6px;"></textarea>
+
+                            <button type="submit" class="btn-small btn-status">
+                                Lưu trạng thái
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        }
+    }
+</div>

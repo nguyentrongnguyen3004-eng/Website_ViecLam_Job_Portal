@@ -1,0 +1,50 @@
+﻿@model IEnumerable<Job.Models.AdminCompanyView>
+@{
+    ViewBag.ActiveMenu = "Companies";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h1 class="text-3xl font-bold mb-6">🏢 Quản lý công ty</h1>
+
+<table class="min-w-full bg-white rounded-xl shadow overflow-hidden">
+    <thead class="bg-gray-200">
+        <tr>
+            <th class="p-3 text-left">Tên công ty</th>
+            <th class="p-3 text-left">Email</th>
+            <th class="p-3 text-left">Trạng thái</th>
+            <th class="p-3 text-left">Hành động</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var c in Model)
+        {
+            <tr class="border-b hover:bg-gray-50">
+                <td class="p-3">@c.company_name</td>
+                <td class="p-3">@c.email</td>
+
+                <td class="p-3">
+                    @if (c.is_verified)
+                    {
+                        <span class="px-3 py-1 bg-green-200 text-green-700 rounded">Đã duyệt</span>
+                    }
+                    else
+                    {
+                        <span class="px-3 py-1 bg-yellow-200 text-yellow-700 rounded">Chờ duyệt</span>
+                    }
+                </td>
+
+                <td class="p-3">
+                    @if (c.is_verified)
+                    {
+                        <a href="/Admin/Unverify/@c.company_id" class="text-red-600 hover:underline">Hủy duyệt</a>
+                    }
+                    else
+                    {
+                        <a href="/Admin/Verify/@c.company_id" class="text-blue-600 hover:underline">Duyệt</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

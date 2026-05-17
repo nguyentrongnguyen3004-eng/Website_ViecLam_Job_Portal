@@ -1,0 +1,88 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <title>Admin Dashboard</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        .sidebar-item:hover {
+            background: rgba(255,255,255,0.1);
+        }
+
+        .active {
+            background: rgba(255,255,255,0.2);
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- Layout grid -->
+    <div class="flex">
+
+        <!-- Sidebar -->
+        <aside class="w-64 h-screen bg-gradient-to-b from-gray-900 to-gray-700 text-white p-5 shadow-lg">
+
+            <h2 class="text-xl font-bold mb-8">
+                🛠 Admin Panel
+            </h2>
+
+            <ul class="space-y-3">
+
+                <li>
+                    <a href="/Admin/Dashboard"
+                       class="sidebar-item block px-4 py-2 rounded-lg
+                              @(ViewBag.ActiveMenu=="Dashboard" ? "active" : "")">
+                        📊 Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/Admin/Accounts"
+                       class="sidebar-item block px-4 py-2 rounded-lg
+                              @(ViewBag.ActiveMenu=="Accounts" ? "active" : "")">
+                        👤 Quản lý tài khoản
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/Admin/Companies"
+                       class="sidebar-item block px-4 py-2 rounded-lg
+                              @(ViewBag.ActiveMenu=="Companies" ? "active" : "")">
+                        🏢 Quản lý công ty
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/Admin/Jobs"
+                       class="sidebar-item block px-4 py-2 rounded-lg
+                              @(ViewBag.ActiveMenu=="Jobs" ? "active" : "")">
+                        📄 Quản lý tin tuyển dụng
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/Account/Logout"
+                       class="sidebar-item block px-4 py-2 rounded-lg bg-red-600">
+                        🚪 Đăng xuất
+                    </a>
+                </li>
+
+            </ul>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="flex-1 p-8">
+            @RenderBody()
+        </main>
+
+    </div>
+
+</body>
+</html>

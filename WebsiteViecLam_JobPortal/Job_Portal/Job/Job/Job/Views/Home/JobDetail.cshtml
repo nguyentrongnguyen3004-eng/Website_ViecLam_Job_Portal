@@ -1,0 +1,91 @@
+﻿
+@{
+    ViewBag.Title = "JobDetail";
+    Layout = "~/Views/Shared/Job.cshtml";
+}
+
+@model Job.Models.JobDetailView
+
+<div class="job-detail-box" style="
+    background:white;
+    padding:30px;
+    max-width:900px;
+    margin:30px auto;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+">
+
+    <!-- Company Header -->
+    <div style="display:flex; gap:20px; align-items:center;">
+        <img src="@Url.Content("~/Uploads/Logos/" + Model.CompanyLogo)" class="company-logo" />" style="width:90px; height:90px; border-radius:10px; object-fit:cover;">
+        <div>
+            <h2 style="margin:0;">@Model.CompanyName</h2>
+            <p style="margin:0; color:gray;">@Model.CompanyAddress</p>
+            <a href="@Model.CompanyWebsite" target="_blank">Website công ty</a>
+        </div>
+    </div>
+
+    <hr />
+
+    <!-- Job Title -->
+    <h1 style="margin-top:10px;">@Model.Title</h1>
+
+    <!-- Info Tags -->
+    <div style="margin:10px 0;">
+        <span class="tag"> @Model.IndustryName</span>
+        <span class="tag"> @Model.LocationName</span>
+        <span class="tag"> @Model.ExperienceLabel</span>
+        <span class="tag"> @Model.SalaryLabel</span>
+        <span class="tag"> @Model.EmploymentType</span>
+        <span class="tag"> @Model.ViewCount lượt xem</span>
+    </div>
+
+    <style>
+        .tag {
+            background: #f1f1f1;
+            padding: 6px 12px;
+            border-radius: 6px;
+            margin-right: 6px;
+            font-size: 14px;
+            display: inline-block;
+        }
+    </style>
+
+    <hr />
+
+    <h3>Mô tả công việc</h3>
+    <p>@Html.Raw(Model.Description)</p>
+
+    <h3>Yêu cầu ứng viên</h3>
+    <p>@Html.Raw(Model.Requirements)</p>
+
+    <div style="margin-top:25px;">
+        <button onclick="applyNow('@Model.JobId')"
+                style="background:#00a859;color:white;padding:12px 25px;border:none;border-radius:8px;font-size:17px;cursor:pointer;">
+            Ứng tuyển ngay
+        </button>
+    </div>
+
+</div>
+<script>
+    function applyNow(jobId) {
+
+        var isLogged = '@(Session["AccountId"] != null ? "1" : "0")';
+        var roleId = '@Session["RoleId"]';
+
+        // ❌ chưa đăng nhập → bắt đăng nhập
+        if (isLogged === "0") {
+            window.location.href = "/Account/Login?returnUrl=/Home/UploadCV?jobId=" + jobId;
+            return;
+        }
+
+        // ❌ không phải ứng viên
+        if (roleId !== "3") {
+            alert("Chỉ ứng viên mới có thể ứng tuyển!");
+            return;
+        }
+
+        // ✔ đã đăng nhập → qua upload CV
+        window.location.href = "/Home/UploadCV?jobId=" + jobId;
+    }
+</script>

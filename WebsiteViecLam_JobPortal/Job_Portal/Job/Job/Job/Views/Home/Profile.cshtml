@@ -1,0 +1,63 @@
+﻿
+@{
+    ViewBag.Title = "Profile";
+    Layout = "~/Views/Shared/Job.cshtml";
+}
+
+@model Job.Models.CandidateProfile
+
+
+<h2 class="mb-3">Hồ sơ ứng viên</h2>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<form action="/Home/Profile" method="post" enctype="multipart/form-data">
+    <div class="form-group">
+        <label>Họ và tên</label>
+        <input type="text" name="full_name" class="form-control" value="@Model.full_name" required />
+    </div>
+
+    <div class="form-group">
+        <label>Số điện thoại</label>
+        <input type="text" name="phone" class="form-control" value="@Model.phone" />
+    </div>
+
+    <div class="form-group">
+        <label>Headline (Vị trí mong muốn)</label>
+        <input type="text" name="headline" class="form-control" value="@Model.headline" />
+    </div>
+
+    <div class="form-group">
+        <label>Giới thiệu bản thân</label>
+        <textarea name="summary" class="form-control" rows="4">@Model.summary</textarea>
+    </div>
+
+    <div class="form-group">
+        <label>Ảnh đại diện</label><br />
+        @if (!string.IsNullOrEmpty(Model.avatar_url))
+        {
+            <img src="@Model.avatar_url" height="120" class="mb-2" />
+        }
+        <input type="file" name="avatar" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Lưu</button>
+</form>
+
+<hr />
+
+
+@if (Model.cv_url != null)
+{
+    <p class="mt-3">
+        <strong>CV mặc định:</strong>
+        <a href="@Model.cv_url" target="_blank">Xem CV</a>
+    </p>
+}

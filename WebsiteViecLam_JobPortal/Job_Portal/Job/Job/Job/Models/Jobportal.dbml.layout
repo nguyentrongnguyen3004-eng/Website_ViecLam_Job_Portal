@@ -1,0 +1,175 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 14.25, 23.5" name="Jobportal">
+  <DataContextMoniker Name="/JobportalDataContext" />
+  <nestedChildShapes>
+    <classShape Id="619cad1b-dc6a-41c6-ad44-edbe5d1d4918" absoluteBounds="3.5, 9, 2, 2.9247054036458309">
+      <DataClassMoniker Name="/JobportalDataContext/Account" />
+      <nestedChildShapes>
+        <elementListCompartment Id="45ba7483-95c5-4381-b88e-aa711829a0f9" absoluteBounds="3.515, 9.46, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="34652414-c922-4f5d-9d94-6ad9959c8e14" absoluteBounds="9.25, 9.125, 2, 2.7324039713541666">
+      <DataClassMoniker Name="/JobportalDataContext/Application" />
+      <nestedChildShapes>
+        <elementListCompartment Id="038cf28b-3628-4036-86ab-0d76c7372a7a" absoluteBounds="9.265, 9.585, 1.9700000000000002, 2.1724039713541665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c31ac151-deec-4f38-883d-55e3d7de9310" absoluteBounds="0.75, 0.75, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/JobportalDataContext/AuditLog" />
+      <nestedChildShapes>
+        <elementListCompartment Id="215a8e8e-6c39-4d89-81ed-ff22d5242bf7" absoluteBounds="0.765, 1.21, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3386c2da-3321-42d3-bc42-7b33e759faa1" absoluteBounds="6.25, 12, 2, 3.1170068359375023">
+      <DataClassMoniker Name="/JobportalDataContext/CandidateProfile" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ea208241-7a0c-436c-a031-669e401edc47" absoluteBounds="6.265, 12.46, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="441c50b9-db21-438a-9235-bc2d8d24ba91" absoluteBounds="6.25, 15.875, 2, 3.1170068359375023">
+      <DataClassMoniker Name="/JobportalDataContext/Company" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e319f55f-6492-45a2-8e34-327e82f4b097" absoluteBounds="6.265, 16.335, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c2d808df-2945-4cff-a514-ec775f0fd31d" absoluteBounds="9, 16.5, 2, 1.9631982421875023">
+      <DataClassMoniker Name="/JobportalDataContext/CompanyJobHistory" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f8d1bc29-53e7-43ab-8139-821dfedd451d" absoluteBounds="9.015, 16.96, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bf83c804-d17b-43ce-b435-9d871d57de02" absoluteBounds="9.25, 6.75, 2, 1.3862939453124996">
+      <DataClassMoniker Name="/JobportalDataContext/ExperienceLevel" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e937d1aa-da84-43e2-9a24-6dd04b7f0055" absoluteBounds="9.265, 7.21, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="fdf3a067-48d2-4973-a6bc-a70165e8e562" absoluteBounds="9.25, 12.875, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/JobportalDataContext/Industry" />
+      <nestedChildShapes>
+        <elementListCompartment Id="97827c23-d988-44f0-a571-fd1d3b209e66" absoluteBounds="9.265, 13.335, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0d0dc0ab-5ace-4316-91fb-24bf5327456d" absoluteBounds="12, 11.875, 2, 4.4631168619791666">
+      <DataClassMoniker Name="/JobportalDataContext/Job" />
+      <nestedChildShapes>
+        <elementListCompartment Id="cff8ad53-d7c1-47f7-bf45-354fcd70b66e" absoluteBounds="12.015, 12.335, 1.9700000000000002, 3.903116861979167" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="7e562cc3-b173-41fb-9fa7-23e51835f306" absoluteBounds="9.25, 19.25, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/JobportalDataContext/Location" />
+      <nestedChildShapes>
+        <elementListCompartment Id="03b1404c-3ad3-496c-af4c-7875f79e6150" absoluteBounds="9.265, 19.71, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="af66efc8-8b1d-4117-a4cc-c09e38273bdc" absoluteBounds="0.75, 9.875, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/JobportalDataContext/Role" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3d92bfa1-3870-440d-bbcd-5c82ad09948d" absoluteBounds="0.765, 10.335, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3864d323-ce73-4235-9859-416003b833ec" absoluteBounds="6.25, 5.5, 2, 2.3478011067708344">
+      <DataClassMoniker Name="/JobportalDataContext/Notification" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2c617a83-8b7e-41e2-9a78-7625c2e427fc" absoluteBounds="6.265, 5.96, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="678c5160-c5b9-426a-a4fe-b05c3337153f" absoluteBounds="9.25, 21.5, 2, 1.7708968098958309">
+      <DataClassMoniker Name="/JobportalDataContext/SalaryRange" />
+      <nestedChildShapes>
+        <elementListCompartment Id="28655f27-e6aa-46ec-9d41-9672c6bebf05" absoluteBounds="9.265, 21.96, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5.5 : 10.4912019856771); (7.16666666666667 : 10.4912019856771 : JumpStart); (7.33333333333333 : 10.4912019856771 : JumpEnd); (9.25 : 10.4912019856771)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/JobportalDataContext/Account/Account_Application" />
+      <nodes>
+        <classShapeMoniker Id="619cad1b-dc6a-41c6-ad44-edbe5d1d4918" />
+        <classShapeMoniker Id="34652414-c922-4f5d-9d94-6ad9959c8e14" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 9.71434849283854); (7.25 : 9.71434849283854); (7.25 : 12)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/JobportalDataContext/Account/Account_CandidateProfile" />
+      <nodes>
+        <classShapeMoniker Id="619cad1b-dc6a-41c6-ad44-edbe5d1d4918" />
+        <classShapeMoniker Id="3386c2da-3321-42d3-bc42-7b33e759faa1" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.5 : 11.9247054036458); (4.5 : 17.4335034179688); (6.25 : 17.4335034179688)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/JobportalDataContext/Account/Account_Company" />
+      <nodes>
+        <classShapeMoniker Id="619cad1b-dc6a-41c6-ad44-edbe5d1d4918" />
+        <classShapeMoniker Id="441c50b9-db21-438a-9235-bc2d8d24ba91" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.25 : 17.4815991210938); (9 : 17.4815991210938)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/JobportalDataContext/Company/Company_CompanyJobHistory" />
+      <nodes>
+        <classShapeMoniker Id="441c50b9-db21-438a-9235-bc2d8d24ba91" />
+        <classShapeMoniker Id="c2d808df-2945-4cff-a514-ec775f0fd31d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(13 : 11.875); (13 : 10.4912019856771); (12.5520808333333 : 10.4912019856771 : JumpStart); (12.3854141666667 : 10.4912019856771 : JumpEnd); (11.25 : 10.4912019856771)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/JobportalDataContext/Job/Job_Application" />
+      <nodes>
+        <classShapeMoniker Id="0d0dc0ab-5ace-4316-91fb-24bf5327456d" />
+        <classShapeMoniker Id="34652414-c922-4f5d-9d94-6ad9959c8e14" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.25 : 16.1065584309896); (12 : 16.1065584309896)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/JobportalDataContext/Company/Company_Job" />
+      <nodes>
+        <classShapeMoniker Id="441c50b9-db21-438a-9235-bc2d8d24ba91" />
+        <classShapeMoniker Id="0d0dc0ab-5ace-4316-91fb-24bf5327456d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 9.03125); (12.4687475 : 9.03125); (12.4687475 : 11.875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/JobportalDataContext/Account/Account_Job" />
+      <nodes>
+        <classShapeMoniker Id="619cad1b-dc6a-41c6-ad44-edbe5d1d4918" />
+        <classShapeMoniker Id="0d0dc0ab-5ace-4316-91fb-24bf5327456d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 7.44314697265625); (13.5312525 : 7.44314697265625); (13.5312525 : 11.875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/JobportalDataContext/ExperienceLevel/ExperienceLevel_Job" />
+      <nodes>
+        <classShapeMoniker Id="bf83c804-d17b-43ce-b435-9d871d57de02" />
+        <classShapeMoniker Id="0d0dc0ab-5ace-4316-91fb-24bf5327456d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 13.6642976888021); (12 : 13.6642976888021)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/JobportalDataContext/Industry/Industry_Job" />
+      <nodes>
+        <classShapeMoniker Id="fdf3a067-48d2-4973-a6bc-a70165e8e562" />
+        <classShapeMoniker Id="0d0dc0ab-5ace-4316-91fb-24bf5327456d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 20.0392976888021); (12.3854141666667 : 20.0392976888021 : JumpStart); (12.5520808333333 : 20.0392976888021 : JumpEnd); (13 : 20.0392976888021); (13 : 16.3381168619792)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/JobportalDataContext/Location/Location_Job" />
+      <nodes>
+        <classShapeMoniker Id="7e562cc3-b173-41fb-9fa7-23e51835f306" />
+        <classShapeMoniker Id="0d0dc0ab-5ace-4316-91fb-24bf5327456d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 10.4719962565104); (3.5 : 10.4719962565104)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/JobportalDataContext/Role/Role_Account" />
+      <nodes>
+        <classShapeMoniker Id="af66efc8-8b1d-4117-a4cc-c09e38273bdc" />
+        <classShapeMoniker Id="619cad1b-dc6a-41c6-ad44-edbe5d1d4918" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.5 : 9); (4.5 : 6.67390055338542); (6.25 : 6.67390055338542)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/JobportalDataContext/Account/Account_Notification" />
+      <nodes>
+        <classShapeMoniker Id="619cad1b-dc6a-41c6-ad44-edbe5d1d4918" />
+        <classShapeMoniker Id="3864d323-ce73-4235-9859-416003b833ec" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 22.3854484049479); (12.4687475 : 22.3854484049479); (12.4687475 : 16.3381168619792)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/JobportalDataContext/SalaryRange/SalaryRange_Job" />
+      <nodes>
+        <classShapeMoniker Id="678c5160-c5b9-426a-a4fe-b05c3337153f" />
+        <classShapeMoniker Id="0d0dc0ab-5ace-4316-91fb-24bf5327456d" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

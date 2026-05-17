@@ -1,0 +1,193 @@
+﻿@model List<Job.Models.JobListView>
+@{
+    ViewBag.Title = "Việc làm tốt nhất";
+    Layout = "~/Views/Shared/Job.cshtml";
+}
+
+<style>
+    a.job-card {
+        text-decoration: none !important;
+        color: inherit;
+        display: block;
+    }
+
+       a.job-card:hover {
+            text-decoration: none !important;
+        }
+     .jobs-section {
+        background: white;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        width: 100%;
+    }
+
+    .filter-tabs {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    .filter-tab {
+        padding: 10px 20px;
+        border-radius: 25px;
+        border: 1px solid #ddd;
+        background: white;
+        cursor: pointer;
+    }
+
+        .filter-tab.active {
+            background: #1b87c3;
+            color: white;
+            border-color: #00b14f;
+        }
+
+    .job-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        width: 100%;
+    }
+
+    .job-card {
+        width: 100%;
+        min-height: 180px;
+        border-radius: 14px;
+        border: 1px solid #e5e7eb;
+        padding: 20px;
+        background: #fff;
+        transition: 0.2s;
+    }
+
+        .job-card:hover {
+            box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+            transform: translateY(-3px);
+        }
+
+    .job-logo {
+        width: 60px;
+        height: 60px;
+        border-radius: 10px;
+        object-fit: contain;
+        background: #f8f8f8;
+        border: 1px solid #eee;
+    }
+
+    .job-title {
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    .company-name {
+        color: #666;
+    }
+    .video-banner {
+        background: linear-gradient(to bottom, #2B4C7E, #3EB5C4);
+        border-radius: 15px;
+        padding: 40px;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .video-content h2 {
+        font-size: 32px;
+        margin-bottom: 15px;
+    }
+
+    .video-content p {
+        font-size: 16px;
+        opacity: 0.9;
+    }
+
+    .video-thumbnail {
+        width: 400px;
+        height: 200px;
+        background: linear-gradient(to bottom, #2B4C7E, #3EB5C4);
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .play-btn {
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(to bottom, #2B4C7E, #3EB5C4);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    }
+    .salary {
+        color: #00aa33;
+        font-weight: bold;
+    }
+</style>
+<div class="video-banner">
+    <div class="video-content">
+        <h2>Tiếp lợi thế,<br>nối thành công</h2>
+        <p>Vieclam.com - Hệ sinh thái nhân sự<br>tiên phong ứng dụng công nghệ<br>tại Việt Nam</p>
+    </div>
+    <div class="video-thumbnail">
+        <iframe width="130%"
+                height="100%"
+                src="https://www.youtube.com/embed/F8-LHRu5cDU?autoplay=1&mute=1&controls=1&modestbranding=1&rel=0"
+                title="YouTube video player"
+                frameborder="0"
+                style="border:0;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+        </iframe>
+    </div>
+    </div>
+<section class="jobs-section">
+    <div class="section-header">
+        <h2 style="color:#108dea">Việc làm tốt nhất</h2>
+    </div>
+
+
+
+    <!-- JOB GRID -->
+
+    <div class="job-grid">
+        @foreach (var job in Model)
+        {
+        <a href="@Url.Action("JobDetail", "Home", new { id = job.JobId })" class="job-card">
+
+            <img src="@job.LogoUrl" class="company-logo" />
+
+            <div class="job-title">@job.Title</div>
+            <div class="company-name">@job.CompanyName</div>
+            <div class="job-info">@job.Salary</div>
+            <div class="job-info">@job.Location</div>
+        </a>
+                }
+        </div>
+    
+        </section>
+
+
+    <!-- AJAX FILTER -->
+    <script>
+        document.querySelectorAll(".filter-tab").forEach(btn => {
+            btn.addEventListener("click", function () {
+
+                document.querySelectorAll(".filter-tab")
+                    .forEach(tab => tab.classList.remove("active"));
+                this.classList.add("active");
+
+                let type = this.dataset.filter;
+
+                fetch(`/Home/FilterJobs?type=${type}`)
+                    .then(res => res.text())
+                    .then(html => {
+                        document.getElementById("jobGrid").innerHTML = html;
+                    });
+            });
+        });
+    </script>

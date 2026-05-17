@@ -1,0 +1,50 @@
+﻿@model IEnumerable<Job.Models.AdminAccountView>
+@{
+    ViewBag.ActiveMenu = "Accounts";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h1 class="text-3xl font-bold mb-6">👤 Quản lý tài khoản</h1>
+
+<table class="min-w-full bg-white rounded-xl shadow overflow-hidden">
+    <thead class="bg-gray-200">
+        <tr>
+            <th class="p-3 text-left">Username</th>
+            <th class="p-3 text-left">Email</th>
+            <th class="p-3 text-left">Vai trò</th>
+            <th class="p-3 text-left">Trạng thái</th>
+            <th class="p-3 text-left">Hành động</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var a in Model)
+        {
+            <tr class="border-b hover:bg-gray-50">
+                <td class="p-3">@a.username</td>
+                <td class="p-3">@a.email</td>
+                <td class="p-3">@a.role_name</td>
+                <td class="p-3">
+                    @if (a.is_locked)
+                    {
+                        <span class="px-3 py-1 bg-red-200 text-red-700 rounded">Khóa</span>
+                    }
+                    else
+                    {
+                        <span class="px-3 py-1 bg-green-200 text-green-700 rounded">Hoạt động</span>
+                    }
+                </td>
+                <td class="p-3">
+                    @if (a.is_locked)
+                    {
+                        <a href="/Admin/Unlock/@a.account_id" class="text-blue-600 hover:underline">Mở khóa</a>
+                    }
+                    else
+                    {
+                        <a href="/Admin/Lock/@a.account_id" class="text-red-600 hover:underline">Khóa</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

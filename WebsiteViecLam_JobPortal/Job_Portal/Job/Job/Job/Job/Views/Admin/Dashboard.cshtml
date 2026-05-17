@@ -1,0 +1,41 @@
+﻿@model Job.Models.AdminDashboardView
+@{
+    ViewBag.ActiveMenu = "Dashboard";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h1 class="text-3xl font-bold mb-6">📊 Thống kê tổng quan</h1>
+
+<div class="grid grid-cols-3 gap-6">
+
+    <div class="p-6 bg-white rounded-xl shadow">
+        <div class="text-gray-600">Nhà tuyển dụng</div>
+        <div class="text-3xl font-bold text-blue-600">@Model.TotalEmployers</div>
+    </div>
+
+    <div class="p-6 bg-white rounded-xl shadow">
+        <div class="text-gray-600">Ứng viên</div>
+        <div class="text-3xl font-bold text-green-600">@Model.TotalCandidates</div>
+    </div>
+
+    <div class="p-6 bg-white rounded-xl shadow">
+        <div class="text-gray-600">Tổng số tin tuyển dụng</div>
+        <div class="text-3xl font-bold text-purple-600">@Model.TotalJobs</div>
+    </div>
+
+    <div class="p-6 bg-white rounded-xl shadow">
+        <div class="text-gray-600">Tin đang hoạt động</div>
+        <div class="text-3xl font-bold text-yellow-600">@Model.TotalActiveJobs</div>
+    </div>
+
+    <div class="p-6 bg-white rounded-xl shadow">
+        <div class="text-gray-600">Lượt ứng tuyển</div>
+        <div class="text-3xl font-bold text-orange-600">@Model.TotalApplications</div>
+    </div>
+
+    <div class="p-6 bg-white rounded-xl shadow">
+        <div class="text-gray-600">Công ty đã duyệt</div>
+        <div class="text-3xl font-bold text-red-600">@Model.TotalVerifiedCompanies</div>
+    </div>
+
+</div>

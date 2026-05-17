@@ -1,0 +1,168 @@
+﻿@{
+    ViewBag.Title = "Tạo tin tuyển dụng";
+    Layout = "~/Views/Shared/Job.cshtml";
+}
+
+@model Job.Models.JobCreateEditView
+
+<style>
+    .job-form-container {
+        max-width: 900px;
+        margin: 30px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 14px;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    }
+
+        .job-form-container h2 {
+            font-size: 26px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #2B4C7E;
+        }
+
+    .form-label {
+        font-weight: 600;
+        margin-bottom: 6px;
+    }
+
+    .form-control {
+        padding: 12px 14px;
+        border-radius: 8px;
+        border: 1px solid #d7d7d7;
+        font-size: 15px;
+    }
+
+    textarea.form-control {
+        min-height: 120px;
+    }
+
+    .btn-submit {
+        background: linear-gradient(to right, #2B4C7E, #3EB5C4);
+        color: white;
+        padding: 12px 25px;
+        border-radius: 8px;
+        border: none;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+        .btn-submit:hover {
+            opacity: 0.9;
+        }
+
+    .btn-back {
+        padding: 12px 25px;
+        font-size: 16px;
+        border-radius: 8px;
+        margin-left: 10px;
+        background: #ddd;
+        border: none;
+    }
+
+    .row {
+        margin-top: 10px;
+    }
+</style>
+
+<div class="job-form-container">
+
+    <h2>📝 Đăng tin tuyển dụng mới</h2>
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    @using (Html.BeginForm("CreateJob", "Employer", FormMethod.Post))
+    {
+        @Html.AntiForgeryToken()
+
+        <!-- TIÊU ĐỀ -->
+        <div class="mb-3">
+            <label class="form-label">Tiêu đề công việc *</label>
+            @Html.TextBoxFor(m => m.Title, new { @class = "form-control", placeholder = "VD: Senior .NET Developer" })
+            @Html.ValidationMessageFor(m => m.Title, "", new { @class = "text-danger" })
+        </div>
+
+        <!-- MÔ TẢ -->
+        <div class="mb-3">
+            <label class="form-label">Mô tả công việc *</label>
+            @Html.TextAreaFor(m => m.Description,
+                new { @class = "form-control", placeholder = "Nội dung mô tả công việc...", rows = 6 })
+            @Html.ValidationMessageFor(m => m.Description, "", new { @class = "text-danger" })
+        </div>
+
+        <!-- YÊU CẦU -->
+        <div class="mb-3">
+            <label class="form-label">Yêu cầu ứng viên</label>
+            @Html.TextAreaFor(m => m.Requirements,
+                new { @class = "form-control", placeholder = "Các yêu cầu của vị trí...", rows = 6 })
+        </div>
+
+        <!-- 2 CỘT -->
+        <div class="row">
+            <div class="col-md-6">
+
+                <div class="mb-3">
+                    <label class="form-label">Mức lương</label>
+                    @Html.DropDownListFor(m => m.SalaryId,
+                        (SelectList)ViewBag.SalaryList,
+                        "-- Chọn mức lương --",
+                        new { @class = "form-control" })
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Ngành nghề</label>
+                    @Html.DropDownListFor(m => m.IndustryId,
+                        (SelectList)ViewBag.IndustryList,
+                        "-- Chọn ngành nghề --",
+                        new { @class = "form-control" })
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="mb-3">
+                    <label class="form-label">Địa điểm</label>
+                    @Html.DropDownListFor(m => m.LocationId,
+                        (SelectList)ViewBag.LocationList,
+                        "-- Chọn địa điểm --",
+                        new { @class = "form-control" })
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Kinh nghiệm</label>
+                    @Html.DropDownListFor(m => m.ExperienceId,
+                        (SelectList)ViewBag.ExperienceList,
+                        "-- Chọn kinh nghiệm --",
+                        new { @class = "form-control" })
+                </div>
+
+            </div>
+        </div>
+
+        <!-- HÌNH THỨC -->
+        <div class="mb-3">
+            <label class="form-label">Hình thức làm việc</label>
+            @Html.TextBoxFor(m => m.EmploymentType,
+                new { @class = "form-control", placeholder = "VD: Full-time, Part-time" })
+        </div>
+
+        <!-- NGÀY HẾT HẠN -->
+        <div class="mb-4">
+            <label class="form-label">Ngày hết hạn</label>
+            @Html.TextBoxFor(m => m.ExpiresAt,
+                "{0:yyyy-MM-dd}",
+                new { @class = "form-control", type = "date" })
+        </div>
+
+        <button type="submit" class="btn-submit">💾 Lưu tin</button>
+
+        <a href="@Url.Action("MyJobs", "Employer")" class="btn-back">⬅ Quay lại</a>
+    }
+</div>

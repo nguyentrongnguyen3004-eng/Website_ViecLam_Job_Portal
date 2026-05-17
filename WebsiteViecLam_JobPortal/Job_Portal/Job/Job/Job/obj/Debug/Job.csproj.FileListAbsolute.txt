@@ -1,0 +1,533 @@
+C:\HQTCSDL\Job\Job\bin\Job.dll.config
+C:\HQTCSDL\Job\Job\bin\Job.dll
+C:\HQTCSDL\Job\Job\bin\Job.pdb
+C:\HQTCSDL\Job\Job\bin\roslyn\csc.exe
+C:\HQTCSDL\Job\Job\bin\roslyn\csc.exe.config
+C:\HQTCSDL\Job\Job\bin\roslyn\csc.rsp
+C:\HQTCSDL\Job\Job\bin\roslyn\csi.exe
+C:\HQTCSDL\Job\Job\bin\roslyn\csi.exe.config
+C:\HQTCSDL\Job\Job\bin\roslyn\csi.rsp
+C:\HQTCSDL\Job\Job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\HQTCSDL\Job\Job\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\Microsoft.Managed.Core.targets
+C:\HQTCSDL\Job\Job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\HQTCSDL\Job\Job\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.AppContext.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Collections.Immutable.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Console.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Globalization.Calendars.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.IO.Compression.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.IO.FileSystem.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Net.Http.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Net.Sockets.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Reflection.Metadata.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.ValueTuple.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Xml.XmlDocument.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Xml.XPath.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\HQTCSDL\Job\Job\bin\roslyn\vbc.exe
+C:\HQTCSDL\Job\Job\bin\roslyn\vbc.exe.config
+C:\HQTCSDL\Job\Job\bin\roslyn\vbc.rsp
+C:\HQTCSDL\Job\Job\bin\roslyn\VBCSCompiler.exe
+C:\HQTCSDL\Job\Job\bin\roslyn\VBCSCompiler.exe.config
+C:\HQTCSDL\Job\Job\bin\Antlr3.Runtime.dll
+C:\HQTCSDL\Job\Job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\HQTCSDL\Job\Job\bin\Microsoft.Web.Infrastructure.dll
+C:\HQTCSDL\Job\Job\bin\Newtonsoft.Json.dll
+C:\HQTCSDL\Job\Job\bin\System.Web.Helpers.dll
+C:\HQTCSDL\Job\Job\bin\System.Web.Mvc.dll
+C:\HQTCSDL\Job\Job\bin\System.Web.Optimization.dll
+C:\HQTCSDL\Job\Job\bin\System.Web.Razor.dll
+C:\HQTCSDL\Job\Job\bin\System.Web.WebPages.Deployment.dll
+C:\HQTCSDL\Job\Job\bin\System.Web.WebPages.dll
+C:\HQTCSDL\Job\Job\bin\System.Web.WebPages.Razor.dll
+C:\HQTCSDL\Job\Job\bin\WebGrease.dll
+C:\HQTCSDL\Job\Job\bin\System.Web.Helpers.xml
+C:\HQTCSDL\Job\Job\bin\System.Web.Mvc.xml
+C:\HQTCSDL\Job\Job\bin\System.Web.Optimization.xml
+C:\HQTCSDL\Job\Job\bin\System.Web.Razor.xml
+C:\HQTCSDL\Job\Job\bin\System.Web.WebPages.xml
+C:\HQTCSDL\Job\Job\bin\System.Web.WebPages.Deployment.xml
+C:\HQTCSDL\Job\Job\bin\System.Web.WebPages.Razor.xml
+C:\HQTCSDL\Job\Job\bin\Newtonsoft.Json.xml
+C:\HQTCSDL\Job\Job\bin\Antlr3.Runtime.pdb
+C:\HQTCSDL\Job\Job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\HQTCSDL\Job\Job\obj\Debug\Job.csproj.AssemblyReference.cache
+C:\HQTCSDL\Job\Job\obj\Debug\Job.csproj.CoreCompileInputs.cache
+C:\HQTCSDL\Job\Job\obj\Debug\Job.csproj.CopyComplete
+C:\HQTCSDL\Job\Job\obj\Debug\Job.dll
+C:\HQTCSDL\Job\Job\obj\Debug\Job.pdb
+C:\HQTCSDL\Job\Job\bin\BCrypt.Net-Next.dll
+C:\HQTCSDL\Job\Job\bin\System.Buffers.dll
+C:\HQTCSDL\Job\Job\bin\System.Memory.dll
+C:\HQTCSDL\Job\Job\bin\System.Numerics.Vectors.dll
+C:\HQTCSDL\Job\Job\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\HQTCSDL\Job\Job\bin\BCrypt.Net-Next.xml
+C:\HQTCSDL\Job\Job\bin\System.Buffers.xml
+C:\HQTCSDL\Job\Job\bin\System.Memory.xml
+C:\HQTCSDL\Job\Job\bin\System.Numerics.Vectors.xml
+C:\HQTCSDL\Job\Job\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Trung\Downloads\Job\Job\Job\bin\Job.dll.config
+C:\Users\Trung\Downloads\Job\Job\Job\bin\Job.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\Job.pdb
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\csc.exe
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\csc.exe.config
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\csc.rsp
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\csi.exe
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\csi.exe.config
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\csi.rsp
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.AppContext.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Console.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.IO.Compression.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Net.Http.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.ValueTuple.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\vbc.exe
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\vbc.exe.config
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\vbc.rsp
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\VBCSCompiler.exe
+C:\Users\Trung\Downloads\Job\Job\Job\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Trung\Downloads\Job\Job\Job\bin\Antlr3.Runtime.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\BCrypt.Net-Next.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\Newtonsoft.Json.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Buffers.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Memory.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Numerics.Vectors.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Web.Helpers.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Web.Mvc.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Web.Optimization.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Web.Razor.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Web.WebPages.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Web.WebPages.Razor.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\WebGrease.dll
+C:\Users\Trung\Downloads\Job\Job\Job\bin\BCrypt.Net-Next.xml
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Buffers.xml
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Memory.xml
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Numerics.Vectors.xml
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Web.Helpers.xml
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Web.Mvc.xml
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Web.Optimization.xml
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Web.Razor.xml
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Web.WebPages.xml
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Trung\Downloads\Job\Job\Job\bin\System.Web.WebPages.Razor.xml
+C:\Users\Trung\Downloads\Job\Job\Job\bin\Newtonsoft.Json.xml
+C:\Users\Trung\Downloads\Job\Job\Job\bin\Antlr3.Runtime.pdb
+C:\Users\Trung\Downloads\Job\Job\Job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Trung\Downloads\Job\Job\Job\obj\Debug\Job.csproj.CoreCompileInputs.cache
+C:\Users\Trung\Downloads\Job\Job\Job\obj\Debug\Job.csproj.CopyComplete
+C:\Users\Trung\Downloads\Job\Job\Job\obj\Debug\Job.dll
+C:\Users\Trung\Downloads\Job\Job\Job\obj\Debug\Job.pdb
+C:\HQTCSDL\Job\Job\Job\bin\Job.dll.config
+C:\HQTCSDL\Job\Job\Job\bin\Job.dll
+C:\HQTCSDL\Job\Job\Job\bin\Job.pdb
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\csc.exe
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\csc.exe.config
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\csc.rsp
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\csi.exe
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\csi.exe.config
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\csi.rsp
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\Microsoft.Managed.Core.targets
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.AppContext.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Collections.Immutable.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Console.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Globalization.Calendars.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.IO.Compression.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.IO.FileSystem.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Net.Http.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Net.Sockets.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Reflection.Metadata.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.ValueTuple.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Xml.XmlDocument.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Xml.XPath.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\vbc.exe
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\vbc.exe.config
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\vbc.rsp
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\VBCSCompiler.exe
+C:\HQTCSDL\Job\Job\Job\bin\roslyn\VBCSCompiler.exe.config
+C:\HQTCSDL\Job\Job\Job\bin\Antlr3.Runtime.dll
+C:\HQTCSDL\Job\Job\Job\bin\BCrypt.Net-Next.dll
+C:\HQTCSDL\Job\Job\Job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\HQTCSDL\Job\Job\Job\bin\Microsoft.Web.Infrastructure.dll
+C:\HQTCSDL\Job\Job\Job\bin\Newtonsoft.Json.dll
+C:\HQTCSDL\Job\Job\Job\bin\System.Buffers.dll
+C:\HQTCSDL\Job\Job\Job\bin\System.Memory.dll
+C:\HQTCSDL\Job\Job\Job\bin\System.Numerics.Vectors.dll
+C:\HQTCSDL\Job\Job\Job\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\HQTCSDL\Job\Job\Job\bin\System.Web.Helpers.dll
+C:\HQTCSDL\Job\Job\Job\bin\System.Web.Mvc.dll
+C:\HQTCSDL\Job\Job\Job\bin\System.Web.Optimization.dll
+C:\HQTCSDL\Job\Job\Job\bin\System.Web.Razor.dll
+C:\HQTCSDL\Job\Job\Job\bin\System.Web.WebPages.Deployment.dll
+C:\HQTCSDL\Job\Job\Job\bin\System.Web.WebPages.dll
+C:\HQTCSDL\Job\Job\Job\bin\System.Web.WebPages.Razor.dll
+C:\HQTCSDL\Job\Job\Job\bin\WebGrease.dll
+C:\HQTCSDL\Job\Job\Job\bin\BCrypt.Net-Next.xml
+C:\HQTCSDL\Job\Job\Job\bin\System.Buffers.xml
+C:\HQTCSDL\Job\Job\Job\bin\System.Memory.xml
+C:\HQTCSDL\Job\Job\Job\bin\System.Numerics.Vectors.xml
+C:\HQTCSDL\Job\Job\Job\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\HQTCSDL\Job\Job\Job\bin\System.Web.Helpers.xml
+C:\HQTCSDL\Job\Job\Job\bin\System.Web.Mvc.xml
+C:\HQTCSDL\Job\Job\Job\bin\System.Web.Optimization.xml
+C:\HQTCSDL\Job\Job\Job\bin\System.Web.Razor.xml
+C:\HQTCSDL\Job\Job\Job\bin\System.Web.WebPages.xml
+C:\HQTCSDL\Job\Job\Job\bin\System.Web.WebPages.Deployment.xml
+C:\HQTCSDL\Job\Job\Job\bin\System.Web.WebPages.Razor.xml
+C:\HQTCSDL\Job\Job\Job\bin\Newtonsoft.Json.xml
+C:\HQTCSDL\Job\Job\Job\bin\Antlr3.Runtime.pdb
+C:\HQTCSDL\Job\Job\Job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\HQTCSDL\Job\Job\Job\obj\Debug\Job.csproj.CoreCompileInputs.cache
+C:\HQTCSDL\Job\Job\Job\obj\Debug\Job.csproj.CopyComplete
+C:\HQTCSDL\Job\Job\Job\obj\Debug\Job.dll
+C:\HQTCSDL\Job\Job\Job\obj\Debug\Job.pdb
+C:\HQTCSDL\Job\Job\Job\obj\Debug\Job.csproj.AssemblyReference.cache
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\Job.dll.config
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\Job.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\Job.pdb
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\csc.exe
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\csc.exe.config
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\csc.rsp
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\csi.exe
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\csi.exe.config
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\csi.rsp
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\Microsoft.Managed.Core.targets
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.AppContext.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Collections.Immutable.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Console.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Globalization.Calendars.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.IO.Compression.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.IO.FileSystem.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Net.Http.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Net.Sockets.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Reflection.Metadata.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.ValueTuple.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Xml.XmlDocument.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Xml.XPath.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\vbc.exe
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\vbc.exe.config
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\vbc.rsp
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\VBCSCompiler.exe
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\roslyn\VBCSCompiler.exe.config
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\Antlr3.Runtime.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\BCrypt.Net-Next.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\Microsoft.Web.Infrastructure.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\Newtonsoft.Json.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Buffers.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Memory.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Numerics.Vectors.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Web.Helpers.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Web.Mvc.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Web.Optimization.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Web.Razor.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Web.WebPages.Deployment.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Web.WebPages.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Web.WebPages.Razor.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\WebGrease.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\BCrypt.Net-Next.xml
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Buffers.xml
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Memory.xml
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Numerics.Vectors.xml
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Web.Helpers.xml
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Web.Mvc.xml
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Web.Optimization.xml
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Web.Razor.xml
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Web.WebPages.xml
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Web.WebPages.Deployment.xml
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\System.Web.WebPages.Razor.xml
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\Newtonsoft.Json.xml
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\Antlr3.Runtime.pdb
+D:\dhth\he_csdl\Job\Job\Job\Job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\dhth\he_csdl\Job\Job\Job\Job\obj\Debug\Job.csproj.AssemblyReference.cache
+D:\dhth\he_csdl\Job\Job\Job\Job\obj\Debug\Job.csproj.CoreCompileInputs.cache
+D:\dhth\he_csdl\Job\Job\Job\Job\obj\Debug\Job.csproj.Up2Date
+D:\dhth\he_csdl\Job\Job\Job\Job\obj\Debug\Job.dll
+D:\dhth\he_csdl\Job\Job\Job\Job\obj\Debug\Job.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\Job.dll.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\Job.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\Job.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\csc.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\csc.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\csc.rsp
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\csi.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\csi.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\csi.rsp
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\Microsoft.Managed.Core.targets
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.AppContext.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Collections.Immutable.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Console.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Globalization.Calendars.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.IO.Compression.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.IO.FileSystem.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Net.Http.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Net.Sockets.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Reflection.Metadata.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.ValueTuple.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Xml.XmlDocument.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Xml.XPath.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\vbc.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\vbc.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\vbc.rsp
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\VBCSCompiler.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\roslyn\VBCSCompiler.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\Antlr3.Runtime.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\BCrypt.Net-Next.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\Microsoft.Web.Infrastructure.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\Newtonsoft.Json.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Buffers.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Memory.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Numerics.Vectors.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Web.Helpers.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Web.Mvc.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Web.Optimization.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Web.Razor.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Web.WebPages.Deployment.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Web.WebPages.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Web.WebPages.Razor.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\WebGrease.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\BCrypt.Net-Next.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Buffers.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Memory.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Numerics.Vectors.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Web.Helpers.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Web.Mvc.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Web.Optimization.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Web.Razor.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Web.WebPages.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Web.WebPages.Deployment.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\System.Web.WebPages.Razor.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\Newtonsoft.Json.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\Antlr3.Runtime.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\obj\Debug\Job.csproj.AssemblyReference.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\obj\Debug\Job.csproj.CoreCompileInputs.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\obj\Debug\Job.csproj.Up2Date
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\obj\Debug\Job.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\Job\Job\Job\obj\Debug\Job.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\Job.dll.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\Job.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\Job.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\csc.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\csc.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\csc.rsp
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\csi.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\csi.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\csi.rsp
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\Microsoft.Managed.Core.targets
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.AppContext.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Collections.Immutable.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Console.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Globalization.Calendars.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.IO.Compression.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.IO.FileSystem.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Net.Http.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Net.Sockets.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Reflection.Metadata.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.ValueTuple.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Xml.XmlDocument.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Xml.XPath.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\vbc.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\vbc.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\vbc.rsp
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\VBCSCompiler.exe
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\roslyn\VBCSCompiler.exe.config
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\Antlr3.Runtime.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\BCrypt.Net-Next.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\Microsoft.Web.Infrastructure.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\Newtonsoft.Json.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Buffers.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Memory.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Numerics.Vectors.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Web.Helpers.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Web.Mvc.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Web.Optimization.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Web.Razor.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Web.WebPages.Deployment.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Web.WebPages.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Web.WebPages.Razor.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\WebGrease.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\BCrypt.Net-Next.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Buffers.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Memory.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Numerics.Vectors.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Web.Helpers.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Web.Mvc.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Web.Optimization.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Web.Razor.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Web.WebPages.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Web.WebPages.Deployment.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\System.Web.WebPages.Razor.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\Newtonsoft.Json.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\Antlr3.Runtime.pdb
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\obj\Debug\Job.csproj.AssemblyReference.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\obj\Debug\Job.csproj.CoreCompileInputs.cache
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\obj\Debug\Job.csproj.Up2Date
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\obj\Debug\Job.dll
+D:\TRỌNG NGUYÊN_14DHTH05_HK5\HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU\SoftCrew\Job_Portal\Job\Job\Job\obj\Debug\Job.pdb

@@ -1,0 +1,93 @@
+﻿@model Job.Models.usp_Employer_DashboardStatsResult
+
+@{
+    ViewBag.Title = "Dashboard nhà tuyển dụng";
+    Layout = "~/Views/Shared/Job.cshtml";
+}
+
+<style>
+    .dash-wrapper {
+        margin-bottom: 40px;
+    }
+
+    .dash-title {
+        font-size: 26px;
+        font-weight: bold;
+        color: #2b4c7e;
+        margin-bottom: 20px;
+    }
+
+    .dash-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0,1fr));
+        gap: 20px;
+    }
+
+    .dash-card {
+        background: #fff;
+        border-radius: 15px;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .dash-label {
+        font-size: 14px;
+        color: #666;
+        margin-bottom: 8px;
+    }
+
+    .dash-number {
+        font-size: 30px;
+        font-weight: 700;
+        color: #2b4c7e;
+    }
+
+    .dash-sub {
+        font-size: 13px;
+        color: #999;
+        margin-top: 4px;
+    }
+</style>
+
+<div class="dash-wrapper">
+    <div class="dash-title">📊 Tổng quan tuyển dụng</div>
+
+    @if (Model == null)
+    {
+        <p>Không có dữ liệu thống kê.</p>
+    }
+    else
+    {
+        <div class="dash-grid">
+            <div class="dash-card">
+                <div class="dash-label">Tổng số tin đã tạo</div>
+                <div class="dash-number">@Model.TotalJobs</div>
+                <div class="dash-sub">Bao gồm cả tin nháp và đã xóa mềm</div>
+            </div>
+
+            <div class="dash-card">
+                <div class="dash-label">Tin đang hiển thị</div>
+                <div class="dash-number">@Model.ActiveJobs</div>
+                <div class="dash-sub">Đang được ứng viên nhìn thấy</div>
+            </div>
+
+            <div class="dash-card">
+                <div class="dash-label">Tin đang chờ duyệt</div>
+                <div class="dash-number">@Model.PendingJobs</div>
+                <div class="dash-sub">Đợi admin phê duyệt</div>
+            </div>
+
+            <div class="dash-card">
+                <div class="dash-label">Tổng số hồ sơ nhận được</div>
+                <div class="dash-number">@Model.TotalApplications</div>
+                <div class="dash-sub">Cho tất cả tin tuyển dụng của bạn</div>
+            </div>
+
+            <div class="dash-card">
+                <div class="dash-label">Hồ sơ mới chưa xem</div>
+                <div class="dash-number">@Model.NewApplications</div>
+                <div class="dash-sub">Nên xử lý sớm để không bỏ lỡ ứng viên tốt</div>
+            </div>
+        </div>
+    }
+</div>

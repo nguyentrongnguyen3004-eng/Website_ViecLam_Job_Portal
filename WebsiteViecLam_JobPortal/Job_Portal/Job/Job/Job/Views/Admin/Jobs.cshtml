@@ -1,0 +1,48 @@
+﻿@model IEnumerable<Job.Models.AdminJobView>
+@{
+    ViewBag.ActiveMenu = "Jobs";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h1 class="text-3xl font-bold mb-6">📄 Quản lý tin tuyển dụng</h1>
+
+<table class="min-w-full bg-white rounded-xl shadow overflow-hidden">
+    <thead class="bg-gray-200">
+        <tr>
+            <th class="p-3 text-left">Tiêu đề</th>
+            <th class="p-3 text-left">Công ty</th>
+            <th class="p-3 text-left">Trạng thái</th>
+            <th class="p-3 text-left">Hành động</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var j in Model)
+        {
+            <tr class="border-b hover:bg-gray-50">
+                <td class="p-3">@j.title</td>
+                <td class="p-3">@j.company_name</td>
+
+                <td class="p-3">
+                    @{
+                        string badge = j.status == 1 ? "bg-yellow-200 text-yellow-700"
+                                   : j.status == 2 ? "bg-green-200 text-green-700"
+                                   : j.status == 3 ? "bg-red-200 text-red-700"
+                                   : "bg-gray-300 text-gray-700";
+                    }
+
+                    <span class="px-3 py-1 rounded @badge">
+                        @j.status
+                    </span>
+                </td>
+
+                <td class="p-3 space-x-3">
+                    <a href="/Admin/Approve/@j.job_id" class="text-green-600 hover:underline">Duyệt</a>
+                    <a href="/Admin/Reject/@j.job_id" class="text-red-600 hover:underline">Từ chối</a>
+                    <a href="/Admin/Hide/@j.job_id" class="text-yellow-600 hover:underline">Ẩn</a>
+                    <a href="/Admin/Show/@j.job_id" class="text-blue-600 hover:underline">Hiện</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

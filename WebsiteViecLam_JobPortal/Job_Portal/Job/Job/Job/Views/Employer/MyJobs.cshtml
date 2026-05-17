@@ -1,0 +1,142 @@
+﻿@model IEnumerable<Job.Models.usp_Employer_GetMyJobsResult>
+@{
+    ViewBag.Title = "Tin đã đăng";
+    Layout = "~/Views/Shared/Job.cshtml";
+}
+
+<style>
+    .jobs-wrapper {
+        background: #fff;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    .title-header {
+        font-size: 26px;
+        color: #2b4c7e;
+        font-weight: bold;
+        margin-bottom: 25px;
+    }
+
+    .job-card {
+        border: 1px solid #e5e7eb;
+        padding: 20px;
+        border-radius: 12px;
+        margin-bottom: 15px;
+        transition: 0.3s;
+    }
+
+        .job-card:hover {
+            background: #f8fafc;
+            transform: translateY(-2px);
+        }
+
+    .job-title {
+        font-size: 18px;
+        font-weight: 600;
+        color: #2b4c7e;
+    }
+
+    .badge-status {
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+    .draft {
+        background: #d1d5db;
+        color: #374151;
+    }
+
+    .pending {
+        background: #fcd34d;
+        color: #92400e;
+    }
+
+    .approved {
+        background: #86efac;
+        color: #065f46;
+    }
+
+    .rejected {
+        background: #fca5a5;
+        color: #991b1b;
+    }
+
+    .job-actions a {
+        margin-left: 8px;
+    }
+</style>
+
+<div class="jobs-wrapper">
+
+    <h2 class="title-header">Tin tuyển dụng của bạn</h2>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">Bạn chưa đăng tin tuyển dụng nào.</div>
+    }
+
+    @foreach (var item in Model)
+    {
+        string statusClass = "draft";
+
+        if (item.status == 0)
+        {
+            statusClass = "draft";
+        }
+        else if (item.status == 1)
+        {
+            statusClass = "pending";
+        }
+        else if (item.status == 2)
+        {
+            statusClass = "approved";
+        }
+        else if (item.status == 3)
+        {
+            statusClass = "rejected";
+        }
+
+        <div class="job-card">
+
+            <div class="d-flex justify-content-between">
+                <div>
+                    <div class="job-title">@item.title</div>
+
+                    <div class="job-meta mt-1">
+                         Ngày tạo:
+                        <strong>@item.created_at.ToString("dd/MM/yyyy")</strong>
+                    </div>
+
+                    <span class="badge-status @statusClass">
+                        @(item.status == 0 ? "Bản nháp" :
+                          item.status == 1 ? "Chờ duyệt" :
+                          item.status == 2 ? "Đã duyệt" :
+                          "Từ chối")
+                    </span>
+                </div>
+
+                <div class="job-actions">
+                    <a href="/Employer/EditJob/@item.job_id" class="btn btn-outline-primary btn-sm">
+                        Sửa
+                    </a>
+
+                    <a href="/Employer/Applications/@item.job_id" class="btn btn-sm btn-info">Ứng viên</a>
+
+
+                    <form method="post" action="/Employer/DeleteJob/@item.job_id" style="display:inline;">
+                        <button onclick="return confirm('Bạn chắc chắn xóa?')" class="btn btn-outline-danger btn-sm">
+                            Xóa
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    }
+
+</div>

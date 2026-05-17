@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TR\u1ECCNG NGUY\u00CAN_14DHTH05_HK5\\H\u1EC6 QU\u1EA2N TR\u1ECA C\u01A0 S\u1EDE D\u1EEE LI\u1EC6U\\Job_Portal\\Job\\Job\\Job\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ACER\\AppData\\Local\\Temp\\9e5e3019-7e43-43f4-8077-2fc2137aa254_Ng4.rar.254\\Ng4\\Ng4\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{864985C7-0AA9-41E6-A3B8-C08BF2F401A8}|Job\\Job.csproj|D:\\TR\u1ECCNG NGUY\u00CAN_14DHTH05_HK5\\H\u1EC6 QU\u1EA2N TR\u1ECA C\u01A0 S\u1EDE D\u1EEE LI\u1EC6U\\Job_Portal\\Job\\Job\\Job\\job\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{864985C7-0AA9-41E6-A3B8-C08BF2F401A8}|Job\\Job.csproj|solutionrelative:job\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{864985C7-0AA9-41E6-A3B8-C08BF2F401A8}|Job\\Job.csproj|D:\\TR\u1ECCNG NGUY\u00CAN_14DHTH05_HK5\\H\u1EC6 QU\u1EA2N TR\u1ECA C\u01A0 S\u1EDE D\u1EEE LI\u1EC6U\\Job_Portal\\Job\\Job\\Job\\job\\models\\jobportal.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{864985C7-0AA9-41E6-A3B8-C08BF2F401A8}|Job\\Job.csproj|solutionrelative:job\\models\\jobportal.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\AppData\\Local\\Temp\\9e5e3019-7e43-43f4-8077-2fc2137aa254_Ng4.rar.254\\Ng4\\Ng4\\Form1.cs",
+              "ToolTip": "C:\\Users\\ACER\\AppData\\Local\\Temp\\9e5e3019-7e43-43f4-8077-2fc2137aa254_Ng4.rar.254\\Ng4\\Ng4\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T10:16:49.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\TR\u1ECCNG NGUY\u00CAN_14DHTH05_HK5\\H\u1EC6 QU\u1EA2N TR\u1ECA C\u01A0 S\u1EDE D\u1EEE LI\u1EC6U\\Job_Portal\\Job\\Job\\Job\\Job\\Web.config",
+              "RelativeDocumentMoniker": "Job\\Web.config",
+              "ToolTip": "D:\\TR\u1ECCNG NGUY\u00CAN_14DHTH05_HK5\\H\u1EC6 QU\u1EA2N TR\u1ECA C\u01A0 S\u1EDE D\u1EEE LI\u1EC6U\\Job_Portal\\Job\\Job\\Job\\Job\\Web.config",
+              "RelativeToolTip": "Job\\Web.config",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwCsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-30T07:21:43.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Jobportal.dbml",
+              "DocumentMoniker": "D:\\TR\u1ECCNG NGUY\u00CAN_14DHTH05_HK5\\H\u1EC6 QU\u1EA2N TR\u1ECA C\u01A0 S\u1EDE D\u1EEE LI\u1EC6U\\Job_Portal\\Job\\Job\\Job\\Job\\Models\\Jobportal.dbml",
+              "RelativeDocumentMoniker": "Job\\Models\\Jobportal.dbml",
+              "ToolTip": "D:\\TR\u1ECCNG NGUY\u00CAN_14DHTH05_HK5\\H\u1EC6 QU\u1EA2N TR\u1ECA C\u01A0 S\u1EDE D\u1EEE LI\u1EC6U\\Job_Portal\\Job\\Job\\Job\\Job\\Models\\Jobportal.dbml",
+              "RelativeToolTip": "Job\\Models\\Jobportal.dbml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2025-11-30T07:00:32.129Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
